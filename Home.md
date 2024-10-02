@@ -5,4 +5,13 @@ Kannettavien laitteiden ja puhelimien myötä kuulokkeiden käyttäjät ovat muo
 
 Miksaaja joutuu käyttämään tilaäänen tuottamiseen ohjelmistoa, joka **koodaa (encode)** äänityksen haluttuun siirtomuotoon. Sen jälkeen koodattu äänitiedosto toimitetaan käyttäjälle, joka **purkaa koodauksen (decode)** kaiutinjärjestelmän tai kuulokkeiden vaatimaan muotoon.
 
-Tässä Wikissä tutustutaan ilmaisiin työkaluihin joiden avulla voidaan tuottaa ja tallentaa kolmiulotteista tilaääntä. Digitaalinen äänityöasema (Digital Audio Workstation, DAW) toimii näiden työkalujen alustana. Monikanavaisen äänen käsittelyyn soveltuvat DAW-ohjelmistot eivät ole ilmaisia, mutta alle sadalla eurolla voi hankkia sopivan työkalun. Esimerkeissä on käytetty **Reaper**-ohjelmaa.
+Tässä Wikissä tutustutaan ilmaisiin työkaluihin joiden avulla voidaan tuottaa ja tallentaa kolmiulotteista tilaääntä. Digitaalinen äänityöasema (Digital Audio Workstation, DAW) toimii näiden työkalujen alustana. Monikanavaisen äänen käsittelyyn soveltuvat DAW-ohjelmistot eivät ole ilmaisia, mutta alle sadalla eurolla voi hankkia sopivan työkalun. Esimerkeissä on käytetty **Reaper**-ohjelmaa [https://www.reaper.fm/](https://www.reaper.fm/). 
+
+## Tilaäänen koodaaminen
+Kolmiulotteinen ääni voidaan miksata suoraan halutulle kaiutin kokoonpanolle tai useita erilaisia kokoonpanoja tukevaan siirtoformaattiin. Tässä yhteydessä käsitellään seuraavia tallennus- ja siirtomuotoja:
+
+| Standardi | Käyttötarkoitus |
+|---|---|
+Dolby Atmos | Teattereiden ...
+Ambisonics | xxxx
+Mpeg 4 H | yyyyy
