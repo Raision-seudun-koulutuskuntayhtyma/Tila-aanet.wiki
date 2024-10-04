@@ -24,5 +24,5 @@ Kolmiulotteinen ääni voidaan miksata suoraan halutulle kaiutin kokoonpanolle t
 | Standardi | Käyttötarkoitus |
 |---|---|
 Dolby Atmos | Teattereiden ja muiden julkisten tilojen tilaäänten miksaus ja jakelu
-Ambisonics | 3D-videoissa, virtuaali- ja lisätyntodellisuden sovellukset
-Mpeg 4 H | yyyyy
+Ambisonics | 3D-videoissa, virtuaalitodellisuuden (Virtual Reality, VR) ja lisätyn todellisuuden (Augmented Reality, AR) sovelluksissa käytettävät muodot
+ITU (International Telecommunication Union)| Kansainväliset standardit tilaäänen kanavien järjestyksestä esim. 5.1 tai laajempiin kaiutinkokoonpanoihin
