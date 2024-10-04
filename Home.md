@@ -19,7 +19,7 @@ Miksaaja joutuu käyttämään tilaäänen tuottamiseen ohjelmistoa, joka **kood
 Tässä Wikissä tutustutaan ilmaisiin työkaluihin joiden avulla voidaan tuottaa ja tallentaa kolmiulotteista tilaääntä. Digitaalinen äänityöasema (Digital Audio Workstation, DAW) toimii näiden työkalujen alustana. Monikanavaisen äänen käsittelyyn soveltuvat DAW-ohjelmistot eivät ole ilmaisia, mutta alle sadalla eurolla voi hankkia sopivan työkalun. Esimerkeissä on käytetty **Reaper**-ohjelmaa [https://www.reaper.fm/](https://www.reaper.fm/). 
 
 ## Tilaäänen koodaaminen
-Kolmiulotteinen ääni voidaan miksata suoraan halutulle kaiutin kokoonpanolle tai useita erilaisia kokoonpanoja tukevaan siirtoformaattiin. Tässä yhteydessä käsitellään seuraavia tallennus- ja siirtomuotoja:
+Kolmiulotteinen ääni voidaan miksata suoraan halutulle kaiutinkokoonpanolle tai useita erilaisia kokoonpanoja tukevaan siirtoformaattiin. Tässä yhteydessä käsitellään seuraavia tallennus- ja siirtomuotoja:
 
 | Standardi | Käyttötarkoitus |
 |---|---|
@@ -36,5 +36,5 @@ VR Micro DearReality | Binaural-miksausaukset, yksinkertainen käyttöliittymä 
 Anaglyph | Binaural-miksausaukset, laajat säätömahdollisuudet | http://anaglyph.dalembert.upmc.fr/
 IEM Plugin Suite | Ambisonics-tuotantaoihin tarvittavia liitännäisiä | https://plugins.iem.at/
 SPARTA | Tilaäänen realiaikaiseen tuottamiseen ja analysoitniin tarkoitettujen työkalujen repositorio | https://github.com/leomccormack/SPARTA/tree/v1.7.1
-Zoom Ambionics Player | Zoom VR -mikrofoninen Ambionics tallennusmuotojen konversio-ohjelma, jossa on myös miksauksessa tarvittavia työkaluja| [-](https://zoomcorp.com/en/us/software-product-page/software-sub-cat/zoomambisonicsplayer/)
+Zoom Ambionics Player | Zoom VR -mikrofoninen Ambionics tallennusmuotojen konversio-ohjelma, jossa on myös miksauksessa tarvittavia työkaluja| (https://zoomcorp.com/en/us/software-product-page/software-sub-cat/zoomambisonicsplayer/)
 Dolby Atmos Composer Essential | Dolby Atmos -miksaus | https://fiedler-audio.com/dolby-atmos-composer-essential/
