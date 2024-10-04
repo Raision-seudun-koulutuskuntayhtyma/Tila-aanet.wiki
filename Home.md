@@ -23,8 +23,8 @@ Kolmiulotteinen ääni voidaan miksata suoraan halutulle kaiutin kokoonpanolle t
 
 | Standardi | Käyttötarkoitus |
 |---|---|
-Dolby Atmos | Teattereiden ja muiden julkisten tilojen tilaäänten miksaus ja jakelu
 Ambisonics | 3D-videoissa, virtuaalitodellisuuden (Virtual Reality, VR) ja lisätyn todellisuuden (Augmented Reality, AR) sovelluksissa käytettävät muodot
+Dolby Atmos | Teattereiden ja muiden julkisten tilojen tilaäänten miksaus ja jakelu
 ITU (International Telecommunication Union)| Kansainväliset standardit tilaäänen kanavien järjestyksestä esim. 5.1 tai laajempiin kaiutinkokoonpanoihin
 
 # Ohjelmistoja
@@ -36,4 +36,5 @@ VR Micro DearReality | Binaural-miksausaukset, yksinkertainen käyttöliittymä 
 Anaglyph | Binaural-miksausaukset, laajat säätömahdollisuudet | http://anaglyph.dalembert.upmc.fr/
 IEM Plugin Suite | Ambisonics-tuotantaoihin tarvittavia liitännäisiä | https://plugins.iem.at/
 SPARTA | Tilaäänen realiaikaiseen tuottamiseen ja analysoitniin tarkoitettujen työkalujen repositorio | https://github.com/leomccormack/SPARTA/tree/v1.7.1
-Zoom Ambionics Player | Zoom VR -mikrofoninen Ambionics tallennusmuotojen konversio-ohjelma, jossa on myös miksauksessa tarvittavia työkaluja
+Zoom Ambionics Player | Zoom VR -mikrofoninen Ambionics tallennusmuotojen konversio-ohjelma, jossa on myös miksauksessa tarvittavia työkaluja| [-](https://zoomcorp.com/en/us/software-product-page/software-sub-cat/zoomambisonicsplayer/)
+Dolby Atmos Composer Essential | Dolby Atmos -miksaus | https://fiedler-audio.com/dolby-atmos-composer-essential/
