@@ -28,7 +28,12 @@ Ambisonics | 3D-videoissa, virtuaalitodellisuuden (Virtual Reality, VR) ja lisä
 ITU (International Telecommunication Union)| Kansainväliset standardit tilaäänen kanavien järjestyksestä esim. 5.1 tai laajempiin kaiutinkokoonpanoihin
 
 # Ohjelmistoja
-Tilaäänen miksaamiseen, koodaamiseen ja dekoodaamiseen käytettäviä ohjelmia on paljon, osa ohjelmista on ilmaisia, mutta parhaimmat ohjelmistot ovat hyvinkin kalliita. Ilmaisillakin ohjelmistoilla pystytään tekemään useimmat äänitykset ja koodaukset. Osassa DAW-ohjelmistoissa on sisäänrakennetut työkalut esim. Dolby Atmos -projektien läpivientiin. Sen sijaan esim. Reaper-sovellukseen työkaluja joudutaan lisäämään **VST-laajenuksina** (Virtual Studio Tools). **Davinci Resolve Studio** sisältää valmiina Dolby Atmos -tuotantoon tarvittavat työkalut. Ilmaisversiosta ne sen sijaan puuttuvat. Davinci Resolvea ei myöskään kannata käyttää Ambisonics-tuotantoihin. Seuraavassa taulukossa on eräitä keskeisiä ja yleisesti käytettyjä ilmaissovelluksia:
+Tilaäänen miksaamiseen, koodaamiseen ja dekoodaamiseen käytettäviä ohjelmia on paljon, osa ohjelmista on ilmaisia, mutta parhaimmat ohjelmistot ovat hyvinkin kalliita. Ilmaisillakin ohjelmistoilla pystytään tekemään useimmat äänitykset ja koodaukset. Osassa DAW-ohjelmistoja on sisäänrakennetut työkalut esim. Dolby Atmos -projektien läpivientiin. Sen sijaan esim. Reaper-sovellukseen työkaluja joudutaan lisäämään **VST-laajenuksina** (Virtual Studio Tools). **Davinci Resolve Studio** -videoeditori sisältää valmiina Dolby Atmos -tuotantoon tarvittavat työkalut. Ilmaisversiosta ne sen sijaan puuttuvat. Davinci Resolvea ei myöskään kannata käyttää Ambisonics-tuotantoihin, vaan ne kannattaa tehdä DAW-ohjelmistolla, esim. **Cubase**, **Nuendo**, **ProTools** ja Reaper soveltuvat parhaiten kaikkeen tilaäänituotantoon. Seuraavassa taulukossa on eräitä keskeisiä ja yleisesti käytettyjä ilmaissovelluksia:
 
 | Sovellus tai liitännäinen | Käyttötarkoitus | Latauslinkki |
 |---|---|---|
+VR Micro DearReality | Binaural-miksausaukset, yksinkertainen käyttöliittymä | https://www.dear-reality.com/pages/download-dearvr-micro
+Anaglyph | Binaural-miksausaukset, laajat säätömahdollisuudet | http://anaglyph.dalembert.upmc.fr/
+IEM Plugin Suite | Ambisonics-tuotantaoihin tarvittavia liitännäisiä | https://plugins.iem.at/
+SPARTA | Tilaäänen realiaikaiseen tuottamiseen ja analysoitniin tarkoitettujen työkalujen repositorio | https://github.com/leomccormack/SPARTA/tree/v1.7.1
+Zoom Ambionics Player | Zoom VR -mikrofoninen Ambionics tallennusmuotojen konversio-ohjelma, jossa on myös miksauksessa tarvittavia työkaluja
