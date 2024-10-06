@@ -1,10 +1,10 @@
 # Tilaäänet
-Tässä yhteydessä **tilaäänellä (Spatial Sound)** tarkoitetaan äänimaailmaa, jossa kuulija voi hahmottaa äänen sijainnin suhteessa itseensä. Immersive Sound -termiä (suom. mukaansatempaava ääni) käytetään myös usein tilaäänen synonyyminä.  Nykyinen viihde- ja peliteollisuus käyttää tilaäänen tuottamiseen useita erilaisia tekniikoita. Perinteisin tapa tuottaa tilaääntä on ollut käyttää kahta stereo-kaiutinta, kuten useimmissa radioissa, televisioissa ja erilaisissa musiikin toistolaitteissa on tehty. Stereoääntä käytettäessä kuulija pystyy hahmottamaan tuleeko ääni vasemmalta tai oikealta ja jossain määrin myös arvioimaan, mikä on äänien suhteellinen etäisyys toisiinsa ja kuinka laajalta alueelta ääni tulee. Se ei kuitenkaan pysty antamaan kuulijalle tietoa tuleeko ääni ylä- tai alapuolelta tai kenties kuuntelijan takaa.
+Tässä yhteydessä **tilaäänellä (Spatial Audio)** tarkoitetaan äänimaailmaa, jossa kuulija voi hahmottaa äänen sijainnin suhteessa itseensä. Immersive Audio -termiä (suom. mukaansatempaava ääni) käytetään myös usein tilaäänen synonyyminä.  Nykyinen viihde- ja peliteollisuus käyttää tilaäänen tuottamiseen useita erilaisia tekniikoita. Perinteisin tapa tuottaa tilaääntä on ollut käyttää kahta stereo-kaiutinta, kuten useimmissa radioissa, televisioissa ja erilaisissa musiikin toistolaitteissa on tehty. Stereoääntä käytettäessä kuulija pystyy hahmottamaan tuleeko ääni vasemmalta tai oikealta ja jossain määrin myös arvioimaan, mikä on äänien suhteellinen etäisyys toisiinsa ja kuinka laajalta alueelta ääni tulee. Se ei kuitenkaan pysty antamaan kuulijalle tietoa tuleeko ääni ylä- tai alapuolelta tai kenties kuuntelijan takaa.
 
 
 ![Stereo712](https://github.com/user-attachments/assets/65427f05-0ab8-4db5-8a9b-1839c7ac9ae1)
 
-_Kuva 1. Äänilähteen sijoittaminen tilaan stereo- ja surround 7.1.2 -miksauksessa ReaSurround-liitännäisen avulla._
+_Äänilähteen sijoittaminen tilaan stereo- ja surround 7.1.2 -miksauksessa ReaSurround-liitännäisen avulla._
 
 Nykyaikaiset elokuvateatterit ja kodin viihdekeskukset käyttävä tyypillisesti kuutta (Surround 5.1) tai kahdeksaa (Surround 7.1) kaiutinta paremman kolmiulotteisen äänimaailman tuottamiseen. Sijoittamalla osa kaiuttimista kuuntelijan taakse saadaan aikaiseksi stereoääntä parempi syvyysvaikutelma. Uusimmissa elokuvateattereissa, museoiden dioraamoissa ja elämyspuistoissa kaiuttimien määrää on edelleen lisätty käyttämällä kattoon tai lattian alle sijoitettuja kaiuttimia tuottamaan kuulijalle tieto äänen korkeusasemasta. Esimerkiksi Surround 7.1.2 -järjestelmässä  on kaksi kattokaiutinta. Ne antavat jo melko tarkan äänen sijainnin, mutta vain tiettyyn kohtaan kuuntelutilaa (sweet spot), jota kuvaa edellisen kuvan punainen puolipallo. Jos halutaan laajalla kuuntelualueella toimiva tilaääni kaiuttimien määrää on kasvatettava entisestään. Kaiuttimien määrän lisääminen ja varautuminen tulevaisuuden toistotekniikoihin on johtanut siihen, että nykyisin ei enää välttämättä tuoteta erillistä stereo, Dolby 5.1 tai Dolby 7.1 -miksausta eri kaiutinyhdistelmille, vaan on kehitetty tallennusmuotoja, jotka mahdollistavat saman miksauksen käyttämisen millä tahansa toistolaitteistolla. Valitettavasti yhtä standardoitua järjestelmää ei ole, vaan miksaaja joutuu valitsemaan haluamansa tallennus- ja siirtomuodon muutamista eri vaihtoehdoista.
 
@@ -12,7 +12,7 @@ Kannettavien laitteiden ja puhelimien myötä kuulokkeiden käyttäjät ovat muo
 
 ![Binaural](https://github.com/user-attachments/assets/90fabfe4-bfa2-416d-85d7-04bde4bbe3d8)
 
-_Kuva 2. Kuulokkeilla tapahtuvan tilaäänen miksaukseen tarkoitetuilla ohjelmilla mahdollistetaan äänen sijoittaminen oikeaa kohtaan (Anaglyph-liitännäinen) ja mahdollistetaan äänen muuttuminen pään liikkeiden mukaan (Waves NX -liitännäinen)._
+_Kuulokkeilla tapahtuvan tilaäänen miksaukseen tarkoitetuilla ohjelmilla mahdollistetaan äänen sijoittaminen oikeaa kohtaan (Anaglyph-liitännäinen) ja mahdollistetaan äänen muuttuminen pään liikkeiden mukaan (Waves NX -liitännäinen)._
 
 Miksaaja joutuu käyttämään tilaäänen tuottamiseen ohjelmistoa, joka **koodaa (encode)** äänityksen haluttuun siirtomuotoon. Sen jälkeen koodattu äänitiedosto toimitetaan käyttäjälle, joka **purkaa koodauksen (decode)** kaiutinjärjestelmän tai kuulokkeiden vaatimaan muotoon.
 
