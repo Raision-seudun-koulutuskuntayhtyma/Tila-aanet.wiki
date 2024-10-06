@@ -13,7 +13,7 @@ Kannettavien laitteiden ja puhelimien myötä kuulokkeiden käyttäjät ovat muo
 
 ![Binaural](https://github.com/user-attachments/assets/90fabfe4-bfa2-416d-85d7-04bde4bbe3d8)
 
-_Kuulokkeilla tapahtuvan tilaäänen miksaukseen tarkoitetuilla ohjelmilla mahdollistetaan äänen sijoittaminen oikeaa kohtaan (Anaglyph-liitännäinen) ja mahdollistetaan äänen muuttuminen pään liikkeiden mukaan (Waves NX -liitännäinen)._
+_Kuulokkeilla tapahtuvan tilaäänen miksaukseen tarkoitetuilla ohjelmilla sijoitetaan äänilähde oikeaan kohtaan  tilassa (Anaglyph-liitännäinen) ja mahdollistetaan äänen muuttuminen pään liikkeiden mukaan (Waves NX -liitännäinen)._
 
 Miksaaja joutuu käyttämään tilaäänen tuottamiseen ohjelmistoa, joka **koodaa (encode)** äänityksen haluttuun siirtomuotoon. Sen jälkeen koodattu äänitiedosto toimitetaan käyttäjälle, joka **purkaa koodauksen (decode)** kaiutinjärjestelmän tai kuulokkeiden vaatimaan muotoon.
 
