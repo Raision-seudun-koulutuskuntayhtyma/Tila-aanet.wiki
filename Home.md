@@ -26,6 +26,7 @@ Kolmiulotteinen ääni voidaan miksata suoraan halutulle kaiutinkokoonpanolle ta
 Ambisonics | 3D-videoissa, virtuaalitodellisuuden (Virtual Reality, VR) ja lisätyn todellisuuden (Augmented Reality, AR) sovelluksissa käytettävät muodot
 Dolby Atmos | Teattereiden ja muiden julkisten tilojen tilaäänten miksaus ja jakelu
 ITU (International Telecommunication Union)| Kansainväliset standardit tilaäänen kanavien järjestyksestä esim. 5.1 tai laajempiin kaiutinkokoonpanoihin
+Mpeg-H | Standardi sisältää videomääritysten lisäksi 3D-äänen lisäämisen useammassa eri formaatissa
 
 # Ohjelmistoja
 Tilaäänen miksaamiseen, koodaamiseen ja dekoodaamiseen käytettäviä ohjelmia on paljon, osa ohjelmista on ilmaisia, mutta parhaimmat ohjelmistot ovat hyvinkin kalliita. Ilmaisillakin ohjelmistoilla pystytään tekemään useimmat äänitykset ja koodaukset. Osassa DAW-ohjelmistoja on sisäänrakennetut työkalut esim. Dolby Atmos -projektien läpivientiin. Sen sijaan esim. Reaper-sovellukseen työkaluja joudutaan lisäämään **VST-laajenuksina** (Virtual Studio Tools). **Davinci Resolve Studio** -videoeditori sisältää valmiina Dolby Atmos -tuotantoon tarvittavat työkalut. Ilmaisversiosta ne sen sijaan puuttuvat. Davinci Resolvea ei myöskään kannata käyttää Ambisonics-tuotantoihin, vaan ne kannattaa tehdä DAW-ohjelmistolla, esim. **Cubase**, **Nuendo**, **ProTools** ja Reaper soveltuvat parhaiten kaikkeen tilaäänituotantoon. Seuraavassa taulukossa on eräitä keskeisiä ja yleisesti käytettyjä ilmaissovelluksia:
