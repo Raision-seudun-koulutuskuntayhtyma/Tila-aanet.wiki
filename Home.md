@@ -30,9 +30,11 @@ ITU (International Telecommunication Union)| Kansainväliset standardit tilaää
 Mpeg-H | Standardi sisältää videomääritysten lisäksi 3D-äänen lisäämisen useammassa eri formaatissa
 
 # Terminologiaa
-Äänituotannossa on syytä tunte keskeiset termit sekä englanniksi että suomeksi. Niiden avulla ohjekirjojen lukeminen ja ohjelmistojen käyttäminen on suhteellisen helppoa. Seuraavassa kuvassa on tyypillinen **digitaalisen audiotyöaseman (Digital Audio Workstation, DAW)** käyttöliittymä:
+Äänituotannossa on syytä tuntea keskeiset termit sekä englanniksi että suomeksi. Niiden avulla ohjekirjojen lukeminen ja ohjelmistojen käyttäminen on suhteellisen helppoa. Seuraavassa kuvassa on tyypillinen **digitaalisen audiotyöaseman (Digital Audio Workstation, DAW)** käyttöliittymä:
 
 ![image](https://github.com/user-attachments/assets/6e42d063-11a0-476b-81f0-40f3d5dec531)
+
+_Reaper DAW:n käyttöliittymä_
 
 | Numero | Suomi | Englanti |
 |---|---|---|
@@ -44,14 +46,14 @@ Mpeg-H | Standardi sisältää videomääritysten lisäksi 3D-äänen lisäämis
 6 | Master-raita | Master (track)
 
 # Ohjelmistoja
-Tilaäänen miksaamiseen, koodaamiseen ja dekoodaamiseen käytettäviä ohjelmia on paljon, osa ohjelmista on ilmaisia, mutta parhaimmat ohjelmistot ovat hyvinkin kalliita. Ilmaisillakin ohjelmistoilla pystytään tekemään useimmat äänitykset ja koodaukset. Osassa DAW-ohjelmistoja on sisäänrakennetut työkalut esim. Dolby Atmos -projektien läpivientiin. Sen sijaan esim. Reaper-sovellukseen työkaluja joudutaan lisäämään **VST-laajenuksina** (Virtual Studio Tools). **Davinci Resolve Studio** -videoeditori sisältää valmiina Dolby Atmos -tuotantoon tarvittavat työkalut. Ilmaisversiosta ne sen sijaan puuttuvat. Davinci Resolven vanhempia versioita (< 19.0) ei myöskään kannata käyttää Ambisonics-tuotantoihin, vaan ne kannattaa tehdä DAW-ohjelmistolla. Reaper ja useimmat ammattikäyttöön suunnitellut DAW-ohjelmisto soveltuvat parhaiten tilaäänituotantoon, vaikka osa videoeditointiohjelmistoista tarjoaakin työkalut tilaääniraitojen tuottamiseen. Seuraavassa taulukossa on eräitä keskeisiä ja yleisesti käytettyjä ilmaissovelluksia:
+Tilaäänen miksaamiseen, koodaamiseen ja dekoodaamiseen käytettäviä ohjelmia on paljon, osa ohjelmista on ilmaisia, mutta parhaimmat ohjelmistot ovat hyvinkin kalliita. Ilmaisillakin ohjelmistoilla pystytään tekemään useimmat äänitykset ja koodaukset. Osassa DAW-ohjelmistoja on sisäänrakennetut työkalut esim. Dolby Atmos -projektien läpivientiin. Sen sijaan esim. Reaper-sovellukseen työkaluja joudutaan lisäämään **VST-laajennuksina** (Virtual Studio Tools). **Davinci Resolve Studio** -videoeditori sisältää valmiina Dolby Atmos -tuotantoon tarvittavat työkalut. Ilmaisversiosta ne sen sijaan puuttuvat. Davinci Resolven vanhempia versioita (< 19.0) ei myöskään kannata käyttää Ambisonics-tuotantoihin, vaan ne kannattaa tehdä DAW-ohjelmistolla. Reaper ja useimmat ammattikäyttöön suunnitellut DAW-ohjelmisto soveltuvat parhaiten tilaäänituotantoon, vaikka osa videoeditointiohjelmistoista tarjoaakin työkalut tilaääniraitojen tuottamiseen. Seuraavassa taulukossa on eräitä keskeisiä ja yleisesti käytettyjä ilmaissovelluksia:
 
 | Sovellus tai liitännäinen | Käyttötarkoitus | Latauslinkki |
 |---|---|---|
 VR Micro DearReality | Binaural-miksausaukset, yksinkertainen käyttöliittymä | https://www.dear-reality.com/pages/download-dearvr-micro
 Anaglyph | Binaural-miksausaukset, laajat säätömahdollisuudet | http://anaglyph.dalembert.upmc.fr/
 IEM Plugin Suite | Ambisonics-tuotantaoihin tarvittavia liitännäisiä | https://plugins.iem.at/
-SPARTA | Tilaäänen realiaikaiseen tuottamiseen ja analysoitniin tarkoitettujen työkalujen repositorio | https://github.com/leomccormack/SPARTA/tree/v1.7.1
+SPARTA | Tilaäänen reaaliaikaiseen tuottamiseen ja analysointiin tarkoitettujen työkalujen repositorio | https://github.com/leomccormack/SPARTA/tree/v1.7.1
 Zoom Ambionics Player | Zoom VR -mikrofoninen Ambionics tallennusmuotojen konversio-ohjelma, jossa on myös miksauksessa tarvittavia työkaluja| (https://zoomcorp.com/en/us/software-product-page/software-sub-cat/zoomambisonicsplayer/)
 Dolby Atmos Composer Essential | Dolby Atmos -miksaus | https://fiedler-audio.com/dolby-atmos-composer-essential/
 MPEG-H Authoring Suite | Työkalut MPEG-H-tuotantoon | https://mpegh.com/mas/
