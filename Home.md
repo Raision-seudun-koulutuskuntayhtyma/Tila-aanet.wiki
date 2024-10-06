@@ -30,7 +30,7 @@ ITU (International Telecommunication Union)| Kansainväliset standardit tilaää
 Mpeg-H | Standardi sisältää videomääritysten lisäksi 3D-äänen lisäämisen useammassa eri formaatissa
 
 # Terminologiaa
-Äänituotannossa on hyvä tuntea keskeiset termit sekä englanniksi että suomeksi. Niiden avulla ohjekirjojen lukeminen ja ohjelmistojen käyttäminen on suhteellisen helppoa. Seuraavassa kuvassa on tyypillinen digitaalisen audiotyöaseman (Digital Audio Workstation, DAW) käyttöliittymä:
+Äänituotannossa on hyvä tuntea keskeiset termit sekä englanniksi että suomeksi. Niiden avulla ohjekirjojen lukeminen ja ohjelmistojen käyttäminen on suhteellisen helppoa. Seuraavassa kuvassa on tyypillinen digitaalisen audiotyöaseman käyttöliittymä:
 
 ![image](https://github.com/user-attachments/assets/6e42d063-11a0-476b-81f0-40f3d5dec531)
 
