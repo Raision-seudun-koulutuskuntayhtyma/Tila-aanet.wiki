@@ -1,7 +1,7 @@
 ![Otsikko](https://github.com/user-attachments/assets/fe9b49d2-9a09-4423-8996-dcc4a5b5b201)
 
 # Tilaäänet
-Tässä yhteydessä **tilaäänellä (Spatial Audio)** tarkoitetaan äänimaailmaa, jossa kuulija voi hahmottaa äänen sijainnin suhteessa itseensä. Immersive Audio -termiä (suom. mukaansatempaava ääni) käytetään myös usein tilaäänen synonyyminä.  Nykyinen viihde- ja peliteollisuus käyttää tilaäänen tuottamiseen useita erilaisia tekniikoita. Perinteisin tapa tuottaa tilaääntä on ollut käyttää kahta stereo-kaiutinta, kuten useimmissa radioissa, televisioissa ja erilaisissa musiikin toistolaitteissa on tehty. Stereoääntä käytettäessä kuulija pystyy hahmottamaan tuleeko ääni vasemmalta tai oikealta ja jossain määrin myös arvioimaan, mikä on äänien suhteellinen etäisyys toisiinsa ja kuinka laajalta alueelta ääni tulee. Se ei kuitenkaan pysty antamaan kuulijalle tietoa tuleeko ääni ylä- tai alapuolelta tai kenties kuuntelijan takaa.
+Tässä yhteydessä **tilaäänellä (Spatial Audio)** tarkoitetaan äänimaailmaa, jossa kuulija voi hahmottaa äänen sijainnin suhteessa itseensä. Immersive Audio -termiä (suom. mukaansatempaava ääni) käytetään myös usein tilaäänen synonyyminä.  Nykyinen viihde- ja peliteollisuus käyttää tilaäänen tuottamiseen useita erilaisia tekniikoita. Perinteisin tapa tuottaa tilaääntä on ollut käyttää kahta stereo-kaiutinta, kuten useimmissa radioissa, televisioissa ja erilaisissa musiikin toistolaitteissa on tehty. Stereoääntä käytettäessä kuulija pystyy hahmottamaan tuleeko ääni vasemmalta tai oikealta ja jossain määrin myös arvioimaan, mikä on äänien suhteellinen etäisyys toisiinsa ja kuinka laajalta alueelta ääni tulee. Se ei kuitenkaan pysty antamaan kuulijalle tietoa tuleeko ääni ylä- tai alapuolelta tai kenties takaa.
 
 ![StereoJa712](https://github.com/user-attachments/assets/3fa285ce-a22b-453a-aa25-a89e47cbf443)
 
@@ -28,6 +28,20 @@ Ambisonics | 3D-videoissa, virtuaalitodellisuuden (Virtual Reality, VR) ja lisä
 Dolby Atmos | Teattereiden ja muiden julkisten tilojen tilaäänten miksaus ja jakelu
 ITU (International Telecommunication Union)| Kansainväliset standardit tilaäänen kanavien järjestyksestä esim. 5.1 tai laajempiin kaiutinkokoonpanoihin
 Mpeg-H | Standardi sisältää videomääritysten lisäksi 3D-äänen lisäämisen useammassa eri formaatissa
+
+# Terminologiaa
+Äänituotannossa on syytä tunte keskeiset termit sekä englanniksi että suomeksi. Niiden avulla ohjekirjojen lukeminen ja ohjelmistojen käyttäminen on suhteellisen helppoa. Seuraavassa kuvassa on tyypillinen **digitaalisen audiotyöaseman (Digital Audio Workstation, DAW)** käyttöliittymä:
+
+![image](https://github.com/user-attachments/assets/6e42d063-11a0-476b-81f0-40f3d5dec531)
+
+| Numero | Suomi | Englanti |
+|---|---|---|
+1 | Raita | Track
+2 | Otos | Take
+3 | Kanava ja sen ääni | Channel audio
+4 | Väylä tai kansio | Bus / Folder
+5 | Mikseri | Mixer
+6 | Master-raita | Master (track)
 
 # Ohjelmistoja
 Tilaäänen miksaamiseen, koodaamiseen ja dekoodaamiseen käytettäviä ohjelmia on paljon, osa ohjelmista on ilmaisia, mutta parhaimmat ohjelmistot ovat hyvinkin kalliita. Ilmaisillakin ohjelmistoilla pystytään tekemään useimmat äänitykset ja koodaukset. Osassa DAW-ohjelmistoja on sisäänrakennetut työkalut esim. Dolby Atmos -projektien läpivientiin. Sen sijaan esim. Reaper-sovellukseen työkaluja joudutaan lisäämään **VST-laajenuksina** (Virtual Studio Tools). **Davinci Resolve Studio** -videoeditori sisältää valmiina Dolby Atmos -tuotantoon tarvittavat työkalut. Ilmaisversiosta ne sen sijaan puuttuvat. Davinci Resolven vanhempia versioita (< 19.0) ei myöskään kannata käyttää Ambisonics-tuotantoihin, vaan ne kannattaa tehdä DAW-ohjelmistolla. Reaper ja useimmat ammattikäyttöön suunnitellut DAW-ohjelmisto soveltuvat parhaiten tilaäänituotantoon, vaikka osa videoeditointiohjelmistoista tarjoaakin työkalut tilaääniraitojen tuottamiseen. Seuraavassa taulukossa on eräitä keskeisiä ja yleisesti käytettyjä ilmaissovelluksia:
