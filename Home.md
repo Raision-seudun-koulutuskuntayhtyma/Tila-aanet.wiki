@@ -17,7 +17,7 @@ _Kuulokkeilla tapahtuvan tilaäänen miksaukseen tarkoitetuilla ohjelmilla sijoi
 
 Miksaaja joutuu käyttämään tilaäänen tuottamiseen ohjelmistoa, joka **koodaa (encode)** äänityksen haluttuun siirtomuotoon. Sen jälkeen koodattu äänitiedosto toimitetaan käyttäjälle, joka **purkaa koodauksen (decode)** kaiutinjärjestelmän tai kuulokkeiden vaatimaan muotoon.
 
-Tässä Wikissä tutustutaan ilmaisiin työkaluihin joiden avulla voidaan tuottaa ja tallentaa kolmiulotteista tilaääntä. Digitaalinen äänityöasema (Digital Audio Workstation, DAW) toimii näiden työkalujen alustana. Monikanavaisen äänen käsittelyyn soveltuvat DAW-ohjelmistot eivät ole ilmaisia, mutta alle sadalla eurolla voi hankkia sopivan työkalun. Esimerkeissä on käytetty **Reaper**-ohjelmaa [https://www.reaper.fm/](https://www.reaper.fm/). 
+Tässä Wikissä tutustutaan ilmaisiin työkaluihin joiden avulla voidaan tuottaa ja tallentaa kolmiulotteista tilaääntä. Digitaalinen äänityöasema **(Digital Audio Workstation, DAW)** toimii näiden työkalujen alustana. Monikanavaisen äänen käsittelyyn soveltuvat DAW-ohjelmistot eivät ole ilmaisia, mutta alle sadalla eurolla voi hankkia sopivan työkalun. Esimerkeissä on käytetty **Reaper**-ohjelmaa [https://www.reaper.fm/](https://www.reaper.fm/). 
 
 ## Tilaäänen koodaaminen
 Kolmiulotteinen ääni voidaan miksata suoraan halutulle kaiutinkokoonpanolle tai useita erilaisia kokoonpanoja tukevaan siirtoformaattiin. Tässä yhteydessä käsitellään seuraavia tallennus- ja siirtomuotoja:
@@ -30,7 +30,7 @@ ITU (International Telecommunication Union)| Kansainväliset standardit tilaää
 Mpeg-H | Standardi sisältää videomääritysten lisäksi 3D-äänen lisäämisen useammassa eri formaatissa
 
 # Terminologiaa
-Äänituotannossa on hyvä tuntea keskeiset termit sekä englanniksi että suomeksi. Niiden avulla ohjekirjojen lukeminen ja ohjelmistojen käyttäminen on suhteellisen helppoa. Seuraavassa kuvassa on tyypillinen **digitaalisen audiotyöaseman (Digital Audio Workstation, DAW)** käyttöliittymä:
+Äänituotannossa on hyvä tuntea keskeiset termit sekä englanniksi että suomeksi. Niiden avulla ohjekirjojen lukeminen ja ohjelmistojen käyttäminen on suhteellisen helppoa. Seuraavassa kuvassa on tyypillinen digitaalisen audiotyöaseman (Digital Audio Workstation, DAW) käyttöliittymä:
 
 ![image](https://github.com/user-attachments/assets/6e42d063-11a0-476b-81f0-40f3d5dec531)
 
