@@ -39,7 +39,7 @@ _Reaper DAW:n käyttöliittymä_
 | Numero | Suomi | Englanti |
 |---|---|---|
 1 | Raita | Track
-2 | Otos | Take
+2 | Otto | Take
 3 | Kanava ja sen ääni | Channel audio
 4 | Väylä tai kansio | Bus / Folder
 5 | Mikseri | Mixer
