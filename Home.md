@@ -46,13 +46,13 @@ _Reaper DAW:n käyttöliittymä_
 6 | Master-raita | Master (track)
 
 ## Miksaus
-Miksauksen tarkoituksena on yhdistää eri äänilähteet yhdeksi kokonaisuudeksi siten, että halutut äänet kuuluvat tasapainoisesti ja selkeästi toisiaan peittämättä. Perinteisesti työ on suoritettu erillisellä analogisella mikserilaitteistolla säätämällä äänilähteiden äänenvoimakkuutta ja sijaintia stereoavaruudessa. Yhdistetty ääni tallennettiin miksauksen yhteydessä stereoraidaksi ns. master-nauhalle. Näin tehdään edelleenkin live-tuotannoissa, joita ei ole tarkoitus nauhoittaa. Digitaaliset moniraitatallentimet ja tietokonepohjaiset audiotyöasemat ovat kuitenkin jo pitkälle syrjäyttäneet analogiset mikserit studiotuotannoissa. Suurissa studioissa äänitasojen ja panoroinnin eli stereosijainnin säätäminen tapahtuu miksauskonsoleiden avulla. Pienemmissä studioissa saatetaan käyttää pelkästään tietokonoetta tai tietokoneen ja ns. DAW-ohjaimen (DAW-controller) yhdistelmää. 
+Miksauksen tarkoituksena on yhdistää eri äänilähteet yhdeksi kokonaisuudeksi siten, että halutut äänet kuuluvat tasapainoisesti ja selkeästi toisiaan peittämättä. Perinteisesti työ on suoritettu erillisellä analogisella mikserilaitteistolla säätämällä äänilähteiden äänenvoimakkuutta ja sijaintia stereoavaruudessa. Yhdistetty ääni tallennettiin miksauksen yhteydessä stereoraidaksi ns. master-nauhalle. Analogisia miksereitä käytetään edelleenkin live-tuotannoissa, joita ei ole tarkoitus nauhoittaa. Digitaaliset moniraitatallentimet ja tietokonepohjaiset audiotyöasemat ovat pitkälle syrjäyttäneet analogiset mikserit studiotuotannoissa. Suurissa studioissa äänitasojen ja panoroinnin eli stereosijainnin säätäminen tapahtuu miksauskonsoleiden avulla. Pienemmissä studioissa saatetaan käyttää pelkästään tietokonoetta tai tietokoneen ja ns. DAW-ohjaimen (DAW-controller) yhdistelmää. 
 
 ![image](https://github.com/user-attachments/assets/b9e70d8c-b697-403c-b47b-1dce394889c2)
 
+_Behriger X-touch audiotyöasemaohjain_
 
-
-Työn helpottamiseksi käytetään erilaisia äänen prosessointiin tarkoitettuja laitteita ja ohjelmistoja. Ekvalisaattorin (Equaliser) avulla voidaan vahvistaa tai vaimentaa haluttuja taajuuksia. Dynaamisilla prosessoreilla taas vaikutetaan äänen voimakkuuden vaihteluihin, vaimennetaan ei toivottuja taustaääniä, estetään äänen säröytyminen tai tehdään säröä tarkoituksellisesti. Kaikujen ja viiveiden avulla parannetaan kuuntelijan tilakokemusta.
+Työn helpottamiseksi käytetään erilaisia äänen prosessointiin tarkoitettuja laitteita ja ohjelmistoja. Ekvalisaattorin (Equaliser) avulla voidaan vahvistaa tai vaimentaa haluttuja taajuuksia. Dynamikkatyökaluilla (Dynamic Processor) taas vaikutetaan äänen voimakkuuden vaihteluihin, vaimennetaan ei-toivottuja taustaääniä, estetään äänen säröytyminen tai tehdään säröä tarkoituksellisesti esim. Sähkökitaran ääneeen. Kaikujen ja viipeiden avulla parannetaan kuuntelijan tilakokemusta.
 
 ## Masterointi
 Miksauksen jälkeen tallenne valmistellaan julkaisua varten. Masteroinnissa pyritään löytämään sopiva tasapaino erilaisten kuunteluympäristöjen suhteen: kuuntelutilana voi olla HiFistin olohuone, auton audiojärjestelmä, kuntoilijan korvanapit tai kesämökin vanha monoradio. Lisäksi masteroinnissa huomioidaan erilaiset jakeluformaatit, kuten äänilevy, CD tai DVD ja erilaiset suoratoistopalvelut.  
