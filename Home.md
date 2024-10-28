@@ -50,7 +50,7 @@ Miksauksen tarkoituksena on yhdistää eri äänilähteet yhdeksi kokonaisuudeks
 
 ![image](https://github.com/user-attachments/assets/b9e70d8c-b697-403c-b47b-1dce394889c2)
 
-_Behriger X-touch audiotyöasemaohjain_
+_Behriger X-touch audiotyöasemaohjaimen liuilla (slider / fader) säädetään raitojen äänen voimakkuutta ja nuppien (knob / rotary) avulla panorointia._
 
 Työn helpottamiseksi käytetään erilaisia äänen prosessointiin tarkoitettuja laitteita ja ohjelmistoja. Ekvalisaattorin (Equaliser) avulla voidaan vahvistaa tai vaimentaa haluttuja taajuuksia. Dynamikkatyökaluilla (Dynamic Processor) taas vaikutetaan äänen voimakkuuden vaihteluihin, vaimennetaan ei-toivottuja taustaääniä, estetään äänen säröytyminen tai tehdään säröä tarkoituksellisesti esim. Sähkökitaran ääneeen. Kaikujen ja viipeiden avulla parannetaan kuuntelijan tilakokemusta.
 
