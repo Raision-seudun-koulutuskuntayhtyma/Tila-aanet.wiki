@@ -52,7 +52,13 @@ Miksauksen tarkoituksena on yhdistää eri äänilähteet yhdeksi kokonaisuudeks
 
 _Behriger X-touch audiotyöasemaohjaimen liuilla (slider / fader) säädetään raitojen äänen voimakkuutta ja nuppien (knob / rotary) avulla panorointia._
 
-Työn helpottamiseksi käytetään erilaisia äänen prosessointiin tarkoitettuja laitteita ja ohjelmistoja. Ekvalisaattorin (Equaliser) avulla voidaan vahvistaa tai vaimentaa haluttuja taajuuksia. Dynamikkatyökaluilla (Dynamic Processor) taas vaikutetaan äänen voimakkuuden vaihteluihin, vaimennetaan ei-toivottuja taustaääniä, estetään äänen säröytyminen tai tehdään säröä tarkoituksellisesti esim. Sähkökitaran ääneeen. Kaikujen ja viipeiden avulla parannetaan kuuntelijan tilakokemusta.
+Työn helpottamiseksi käytetään erilaisia äänen prosessointiin tarkoitettuja laitteita ja ohjelmistoja. Ekvalisaattorin (Equaliser) avulla voidaan vahvistaa tai vaimentaa haluttuja taajuuksia. Huonetila saattaa resonoida ei-toivotusti tai esiintyjän äänessä saattaa olla korostuneita taajuuksia, joita halutaan vaimentaa. Suhisevia S-kirjamia, paukkuvia P- ja B-kirjaimia voidaan pehmentää ja äänen parhaita ominaisuuksia voidaan korostaa.
+
+![image](https://github.com/user-attachments/assets/79940265-f817-442b-a805-6aba84f58586)
+
+_TDR Nova on ilmainen dynaaminen ekvalisaattori, jolla on korostettu äänen alakeskialueen ääntä ja leikattu liian kuuluvia S-äänteitä. Ylipäästösuodattimella kaikkein matalimpia ääniä on leikattu voimakkaasti hälyäänten vähentämiseksi._
+
+Dynamikkatyökaluilla (Dynamic Processor) taas vaikutetaan äänen voimakkuuden vaihteluihin, vaimennetaan ei-toivottuja taustaääniä, estetään äänen säröytyminen tai tehdään säröä tarkoituksellisesti esim. Sähkökitaran ääneeen. Kaikujen ja viipeiden avulla parannetaan kuuntelijan tilakokemusta.
 
 ## Masterointi
 Miksauksen jälkeen tallenne valmistellaan julkaisua varten. Masteroinnissa pyritään löytämään sopiva tasapaino erilaisten kuunteluympäristöjen suhteen: kuuntelutilana voi olla HiFistin olohuone, auton audiojärjestelmä, kuntoilijan korvanapit tai kesämökin vanha monoradio. Lisäksi masteroinnissa huomioidaan erilaiset jakeluformaatit, kuten äänilevy, CD tai DVD ja erilaiset suoratoistopalvelut.  
