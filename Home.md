@@ -60,6 +60,10 @@ _TDR Nova on ilmainen dynaaminen ekvalisaattori, jolla on korostettu äänen ala
 
 Dynamikkatyökaluilla (Dynamic Processor) taas vaikutetaan äänen voimakkuuden vaihteluihin, vaimennetaan ei-toivottuja taustaääniä, estetään äänen säröytyminen tai tehdään säröä tarkoituksellisesti esim. Sähkökitaran ääneeen. Kaikujen ja viipeiden avulla parannetaan kuuntelijan tilakokemusta.
 
+![image](https://github.com/user-attachments/assets/c136d02d-9a10-4399-8a27-5a0c6f513fc4)
+
+_TDR Kotelnikov on kompresori, jolla voidaan pienentää sekä nopeita äänihuippuja että keskimääräistä (RMS) äänen voimakkuutta. Se on tarkoitettu pääasiassa masterointiin, mutta sitä voi käyttää myös yksittäisen raidan tai väylän kompressorina._
+
 ## Masterointi
 Miksauksen jälkeen tallenne valmistellaan julkaisua varten. Masteroinnissa pyritään löytämään sopiva tasapaino erilaisten kuunteluympäristöjen suhteen: kuuntelutilana voi olla HiFistin olohuone, auton audiojärjestelmä, kuntoilijan korvanapit tai kesämökin vanha monoradio. Lisäksi masteroinnissa huomioidaan erilaiset jakeluformaatit, kuten äänilevy, CD tai DVD ja erilaiset suoratoistopalvelut.  
 
